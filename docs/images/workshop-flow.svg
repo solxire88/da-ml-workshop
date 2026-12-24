@@ -1,0 +1,62 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 600" width="1200" height="600" role="img" aria-labelledby="t" font-family="Inter, 'Segoe UI', system-ui, sans-serif">
+<title id="t">Workshop flow: chapters 0 to 2 build a first model on crude data, chapters 3 to 5 clean, explore and engineer the data, chapter 6 trains the final model and compares it with the first.</title>
+<defs><linearGradient id="bg" x1="0" y1="0" x2="0.4" y2="1"><stop offset="0" stop-color="#0A1A3A"/><stop offset="0.55" stop-color="#0E2552"/><stop offset="1" stop-color="#12357A"/></linearGradient>
+<marker id="a" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0 10 5 0 10z" fill="#5D95CE"/></marker></defs>
+<rect width="1200" height="600" rx="18" fill="url(#bg)"/>
+<text x="40" y="46" font-size="15" fill="#3FD0E6" font-weight="700" text-anchor="start" font-family="Montserrat, 'Segoe UI', system-ui, sans-serif">PART 1 · THE CRUDE DATA</text>
+<rect x="40" y="64" width="340" height="132" rx="12" fill="#fff" fill-opacity="0.07" stroke="#fff" stroke-opacity="0.18" stroke-width="1.5"/>
+<text x="210.0" y="92" font-size="13" fill="#3FD0E6" font-weight="700" text-anchor="middle" font-family="Montserrat, 'Segoe UI', system-ui, sans-serif">CHAPTER 0</text>
+<text x="210.0" y="126" font-size="19" fill="#fff" font-weight="700" text-anchor="middle" font-family="Montserrat, 'Segoe UI', system-ui, sans-serif">Getting started</text>
+<text x="210.0" y="156" font-size="16" fill="#C3CCDD" font-weight="400" text-anchor="middle">Notebook basics, pandas,</text>
+<text x="210.0" y="178" font-size="16" fill="#C3CCDD" font-weight="400" text-anchor="middle">a first look at the orders</text>
+<rect x="430" y="64" width="340" height="132" rx="12" fill="#fff" fill-opacity="0.07" stroke="#fff" stroke-opacity="0.18" stroke-width="1.5"/>
+<text x="600.0" y="92" font-size="13" fill="#3FD0E6" font-weight="700" text-anchor="middle" font-family="Montserrat, 'Segoe UI', system-ui, sans-serif">CHAPTER 1</text>
+<text x="600.0" y="126" font-size="19" fill="#fff" font-weight="700" text-anchor="middle" font-family="Montserrat, 'Segoe UI', system-ui, sans-serif">Models speak numbers</text>
+<text x="600.0" y="156" font-size="16" fill="#C3CCDD" font-weight="400" text-anchor="middle">Drop unusable columns,</text>
+<text x="600.0" y="178" font-size="16" fill="#C3CCDD" font-weight="400" text-anchor="middle">one-hot encode the text</text>
+<rect x="820" y="64" width="340" height="132" rx="12" fill="#fff" fill-opacity="0.07" stroke="#fff" stroke-opacity="0.18" stroke-width="1.5"/>
+<text x="990.0" y="92" font-size="13" fill="#3FD0E6" font-weight="700" text-anchor="middle" font-family="Montserrat, 'Segoe UI', system-ui, sans-serif">CHAPTER 2</text>
+<text x="990.0" y="126" font-size="19" fill="#fff" font-weight="700" text-anchor="middle" font-family="Montserrat, 'Segoe UI', system-ui, sans-serif">The baseline</text>
+<text x="990.0" y="156" font-size="16" fill="#C3CCDD" font-weight="400" text-anchor="middle">Train/test split, first XGBoost,</text>
+<text x="990.0" y="178" font-size="16" fill="#C3CCDD" font-weight="400" text-anchor="middle">score it with recall</text>
+<path d="M382 130H424" fill="none" stroke="#5D95CE" stroke-width="2.5" marker-end="url(#a)"/>
+<path d="M772 130H814" fill="none" stroke="#5D95CE" stroke-width="2.5" marker-end="url(#a)"/>
+<path d="M990 198V226Q990 238 978 238H174Q162 238 162 250V278" fill="none" stroke="#5D95CE" stroke-width="2.5" marker-end="url(#a)"/>
+<text x="600" y="229" font-size="15" fill="#FBBF24" font-weight="600" text-anchor="middle">first score to beat. Now go back to the data</text>
+<text x="1160" y="266" font-size="15" fill="#3FD0E6" font-weight="700" text-anchor="end" font-family="Montserrat, 'Segoe UI', system-ui, sans-serif">PART 2 · THE DATA WORK, THEN THE SAME MODEL</text>
+<rect x="40" y="284" width="250" height="132" rx="12" fill="#fff" fill-opacity="0.07" stroke="#fff" stroke-opacity="0.18" stroke-width="1.5"/>
+<text x="165.0" y="312" font-size="13" fill="#3FD0E6" font-weight="700" text-anchor="middle" font-family="Montserrat, 'Segoe UI', system-ui, sans-serif">CHAPTER 3</text>
+<text x="165.0" y="346" font-size="19" fill="#fff" font-weight="700" text-anchor="middle" font-family="Montserrat, 'Segoe UI', system-ui, sans-serif">Clean the mess</text>
+<text x="165.0" y="376" font-size="16" fill="#C3CCDD" font-weight="400" text-anchor="middle">Duplicates, typos, types,</text>
+<text x="165.0" y="398" font-size="16" fill="#C3CCDD" font-weight="400" text-anchor="middle">empty cells</text>
+<rect x="330" y="284" width="250" height="132" rx="12" fill="#fff" fill-opacity="0.07" stroke="#fff" stroke-opacity="0.18" stroke-width="1.5"/>
+<text x="455.0" y="312" font-size="13" fill="#3FD0E6" font-weight="700" text-anchor="middle" font-family="Montserrat, 'Segoe UI', system-ui, sans-serif">CHAPTER 4</text>
+<text x="455.0" y="346" font-size="19" fill="#fff" font-weight="700" text-anchor="middle" font-family="Montserrat, 'Segoe UI', system-ui, sans-serif">Explore</text>
+<text x="455.0" y="376" font-size="16" fill="#C3CCDD" font-weight="400" text-anchor="middle">Return rate by group.</text>
+<text x="455.0" y="398" font-size="16" fill="#C3CCDD" font-weight="400" text-anchor="middle">Find night orders, long waits</text>
+<rect x="620" y="284" width="250" height="132" rx="12" fill="#fff" fill-opacity="0.07" stroke="#fff" stroke-opacity="0.18" stroke-width="1.5"/>
+<text x="745.0" y="312" font-size="13" fill="#3FD0E6" font-weight="700" text-anchor="middle" font-family="Montserrat, 'Segoe UI', system-ui, sans-serif">CHAPTER 5</text>
+<text x="745.0" y="346" font-size="19" fill="#fff" font-weight="700" text-anchor="middle" font-family="Montserrat, 'Segoe UI', system-ui, sans-serif">Engineer the signal</text>
+<text x="745.0" y="376" font-size="16" fill="#C3CCDD" font-weight="400" text-anchor="middle">Add order_hour and</text>
+<text x="745.0" y="398" font-size="16" fill="#C3CCDD" font-weight="400" text-anchor="middle">delivery_days</text>
+<rect x="910" y="284" width="250" height="132" rx="12" fill="#3FD0E6" fill-opacity="0.14" stroke="#3FD0E6" stroke-opacity="0.8" stroke-width="1.5"/>
+<text x="1035.0" y="312" font-size="13" fill="#3FD0E6" font-weight="700" text-anchor="middle" font-family="Montserrat, 'Segoe UI', system-ui, sans-serif">CHAPTER 6</text>
+<text x="1035.0" y="346" font-size="19" fill="#fff" font-weight="700" text-anchor="middle" font-family="Montserrat, 'Segoe UI', system-ui, sans-serif">The final model</text>
+<text x="1035.0" y="376" font-size="16" fill="#C3CCDD" font-weight="400" text-anchor="middle">Class weight, new settings,</text>
+<text x="1035.0" y="398" font-size="16" fill="#C3CCDD" font-weight="400" text-anchor="middle">first vs final recall</text>
+<path d="M292 350H324" fill="none" stroke="#5D95CE" stroke-width="2.5" marker-end="url(#a)"/>
+<path d="M582 350H614" fill="none" stroke="#5D95CE" stroke-width="2.5" marker-end="url(#a)"/>
+<path d="M872 350H904" fill="none" stroke="#5D95CE" stroke-width="2.5" marker-end="url(#a)"/>
+<text x="40" y="462" font-size="13" fill="#C3CCDD" font-weight="700" text-anchor="start" font-family="Montserrat, 'Segoe UI', system-ui, sans-serif">THE DATA FILE AT EACH STAGE</text>
+<rect x="40" y="480" width="290" height="46" rx="8" fill="#050d1f" fill-opacity="0.75" stroke="#3FD0E6" stroke-opacity="0.45"/>
+<text x="185.0" y="509" font-size="16" fill="#fff" font-weight="600" text-anchor="middle" font-family="'JetBrains Mono', ui-monospace, Menlo, monospace">data/orders_raw.csv</text>
+<text x="185.0" y="552" font-size="14" fill="#C3CCDD" font-weight="400" text-anchor="middle">in the repo, used from chapter 0</text>
+<rect x="455" y="480" width="290" height="46" rx="8" fill="#050d1f" fill-opacity="0.75" stroke="#3FD0E6" stroke-opacity="0.45"/>
+<text x="600.0" y="509" font-size="16" fill="#fff" font-weight="600" text-anchor="middle" font-family="'JetBrains Mono', ui-monospace, Menlo, monospace">data/orders_clean.csv</text>
+<text x="600.0" y="552" font-size="14" fill="#C3CCDD" font-weight="400" text-anchor="middle">saved at the end of chapter 3</text>
+<rect x="870" y="480" width="290" height="46" rx="8" fill="#050d1f" fill-opacity="0.75" stroke="#3FD0E6" stroke-opacity="0.45"/>
+<text x="1015.0" y="509" font-size="16" fill="#fff" font-weight="600" text-anchor="middle" font-family="'JetBrains Mono', ui-monospace, Menlo, monospace">data/orders_features.csv</text>
+<text x="1015.0" y="552" font-size="14" fill="#C3CCDD" font-weight="400" text-anchor="middle">saved at the end of chapter 5</text>
+<path d="M338 503H447" fill="none" stroke="#5D95CE" stroke-width="2.5" marker-end="url(#a)"/>
+<path d="M753 503H862" fill="none" stroke="#5D95CE" stroke-width="2.5" marker-end="url(#a)"/>
+</svg>
